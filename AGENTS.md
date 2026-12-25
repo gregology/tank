@@ -193,6 +193,8 @@ draw-helpers.js canvas primitives
 electron/    Steam Machine shell, outside the game: main.js (composition root),
              pads/ (kernel event nodes → standard Gamepad snapshots),
              launch-options, diagnostics, preload.cjs (window.tankedShell)
+stat/        page views for the website only (gregology/stat). index.html loads it on
+             tank.gho.st, and the desktop build leaves it out
 steam/       packaging: package.sh, install.sh, tanked.sh (launcher), artwork/ +
              steam_artwork.py (library art, rendered by tools/make-artwork.mjs)
 ```

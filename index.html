@@ -12,5 +12,9 @@
 <body>
     <canvas id="game-canvas"></canvas>
     <script type="module" src="js/main.js"></script>
+    <script type="module">
+        // The website only. The desktop build has no stat/ folder.
+        if (location.hostname === "tank.gho.st") import("./stat/stat.js");
+    </script>
 </body>
 </html>
